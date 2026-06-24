@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Aàhd ❤️</title>
+<style>
+body{margin:0;font-family:Tahoma;background:linear-gradient(180deg,#fff,#ffe4ee);text-align:center;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+h1{font-size:58px;color:#ff2e7e;margin:10px}
+.hero-text{font-size:22px}
+.btn{background:#ff2e7e;color:#fff;padding:16px 30px;border-radius:40px;text-decoration:none;font-size:22px}
+.card{background:#fff;margin:20px auto;padding:25px;max-width:900px;border-radius:24px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.counter{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+.box{background:#fff0f6;padding:15px;border-radius:18px;width:90px}
+.box span{display:block;font-size:28px;font-weight:bold;color:#ff2e7e}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.gallery img{width:100%;border-radius:15px;transition:.3s}
+.gallery img:hover{transform:scale(1.04)}
+#overlay{position:fixed;inset:0;background:#fff5f8;display:flex;justify-content:center;align-items:center;flex-direction:column;z-index:999}
+</style>
+</head>
+<body>
+
+<div id="overlay">
+<h1>Aàhd ❤️</h1>
+<p>لديك مفاجأة صغيرة...</p>
+<button onclick="openSite()" class="btn">🎁 Open Your Surprise</button>
+</div>
+
+<div class="hero">
+<h1>Happy Birthday ❤️<br>Aàhd</h1>
+<div class="hero-text">
+397 KM 🌍<br>
+مهما كانت المسافة والتحديات...<br>
+صدقيني هوصلك ❤️✨
+</div>
+</div>
+
+<div class="card">
+<h2>⏳ Since The Day You Said "I Love You"</h2>
+<div class="counter">
+<div class="box"><span id="days"></span>Days</div>
+<div class="box"><span id="hours"></span>Hours</div>
+<div class="box"><span id="minutes"></span>Minutes</div>
+<div class="box"><span id="seconds"></span>Seconds</div>
+</div>
+</div>
+
+<div class="card">
+<h2>💌 رسالة ليكي</h2>
+<p>
+سنة جديدة زادت ف عمر حبيبتى و مزادتش منها غير جمالها ♥️✨<br><br>
+اللهم اني استودعك عامًا مضى من عمرها وعامًا قادمًا.<br><br>
+كل سنة وأنتِ أقرب حد لقلبي ❤️🌍
+</p>
+</div>
+
+<div class="card">
+<h2>🎵 Our Song</h2>
+<audio controls style="width:90%;max-width:500px">
+<source src="Albumaty.Com_wygz_amyrh_-_ma_ash.mp3" type="audio/mpeg">
+</audio>
+<p>❤️ اضغطي تشغيل واسمعي الأغنية جوه الموقع</p>
+</div>
+
+<div class="card">
+<h2>❤️ Our Story</h2>
+<p><b>16/08/2025</b><br>اليوم اللي دخلتي فيه حياتي.</p>
+<p><b>That Look 👀</b><br>عمري ما هنسى نظرة العيون بينا.</p>
+<p><b>06/02/2026 ❤️</b><br>أول مرة قلبي دق بجد لما قولتي بحبك.</p>
+<p><b>397 KM 🌍</b><br>لكن ولا خطوة بين قلوبنا.</p>
+</div>
+
+<div class="card">
+<h2>📸 Gallery</h2>
+<p>حط الصور بنفس الأسماء: hero.jpg, gallery1.jpg ... gallery9.jpg</p>
+<div class="gallery">
+<img src="gallery1.jpg"><img src="gallery2.jpg"><img src="gallery3.jpg">
+<img src="gallery4.jpg"><img src="gallery5.jpg"><img src="gallery6.jpg">
+<img src="gallery7.jpg"><img src="gallery8.jpg"><img src="gallery9.jpg">
+</div>
+</div>
+
+<div class="card">
+<h2>Made With All My Love ❤️</h2>
+<h3>Kareem</h3>
+<p>لو رجع بيا الزمن ألف مرة... هختارك كل مرة ❤️</p>
+</div>
+
+<script>
+function openSite(){document.getElementById('overlay').style.display='none';}
+
+const startDate=new Date("2026-02-06T00:00:00");
+function update(){
+const diff=new Date()-startDate;
+document.getElementById('days').innerText=Math.floor(diff/86400000);
+document.getElementById('hours').innerText=Math.floor(diff%86400000/3600000);
+document.getElementById('minutes').innerText=Math.floor(diff%3600000/60000);
+document.getElementById('seconds').innerText=Math.floor(diff%60000/1000);
+}
+setInterval(update,1000);update();
+</script>
+</body>
+</html>
